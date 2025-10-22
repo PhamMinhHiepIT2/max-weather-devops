@@ -16,7 +16,7 @@ patchesStrategicMerge:
 images:
   - name: weather-api
     newName: 972709131469.dkr.ecr.ap-southeast-2.amazonaws.com/max-weather-dev
-    newTag: 1.0.3
+    newTag: 1.2.0
 replicas:
   - name: weather-api
     count: 1
